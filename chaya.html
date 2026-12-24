@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>משחק הצבעים - בונוס</title>
+    <link rel="stylesheet" href="chaya.css?v=20261224-impossible-mismatch">
+</head>
+<body>
+    <button class="background-avatar" type="button" aria-label="אווטאר בונוס: קבלי 3 נקודות">
+        <span class="avatar-face">🎨</span>
+        <span class="avatar-count" aria-live="polite">5</span>
+    </button>
+    <center>
+    <h1 id="game-title">משחק הצבעים!</h1>
+    <button id="background-sound" type="button" aria-label="הפעלת מוזיקת רקע">🔇</button>
+    <div id="music-controls">
+        <label for="music-track">מוזיקה</label>
+        <select id="music-track">
+            <option value="karma">קארמה</option>
+            <option value="smile">חיוך</option>
+            <option value="one-more-dance">עוד ריקוד אחד</option>
+            <option value="what-about-action">אקשן</option>
+        </select>
+    </div>
+    <div id="difficulty-controls">
+        <label for="difficulty-level">רמה</label>
+        <select id="difficulty-level">
+            <option value="standard">רגיל</option>
+            <option value="easy">קל</option>
+            <option value="medium">בינוני</option>
+            <option value="hard">קשה</option>
+            <option value="impossible">בלתי אפשרי</option>
+        </select>
+    </div>
+    <div id="audio-status" role="status" aria-live="polite" hidden></div>
+    <div id="score">נקודות: 0</div>
+    <div id="round-timer" aria-live="polite"></div>
+    <div id="prompt"></div>
+    <div id="icons"></div>
+    <audio id="background-track" loop preload="none"></audio>
+    <audio id="bonus-sound" src="mixkit-achievement-bell-600.wav" preload="auto"></audio>
+    </center>
+    <script src="game-data.js?v=20261222-difficulty-motion"></script>
+    <script src="game-audio.js?v=20261222-difficulty-motion"></script>
+    <script src="game.js?v=20261224-impossible-mismatch"></script>
+
+</body>
+</html>

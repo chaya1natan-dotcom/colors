@@ -1,0 +1,38 @@
+window.ColorGameData = {
+  colors: [
+    "red", "orange", "yellow", "green", "turquoise", "violet",
+    "purple", "maroon", "lime",
+    "silver", "coral", "lavender", "mint", "white",
+  ],
+  colorNames: {
+    orange: "כתום",
+    yellow: "צהוב",
+    green: "ירוק",
+    red: "אדום",
+    purple: "סגול",
+    turquoise: "טורקיז",
+    violet: "סגול בהיר",
+    white: "לבן",
+    maroon: "בורדו",
+    lime: "ירוק ליים",
+    silver: "כסף",
+    coral: "אלמוג",
+    lavender: "לבנדר",
+    mint: "מנטה",
+  },
+  compliments: ["אלופה!", "מצוין, הצלחת!", "איזו עבודה נהדרת!", "את פשוט נהדרת!"],
+  correctEmojis: ["💖", "💕", "💗", "💓", "💘"],
+  difficulties: {
+    standard: { colorCount: 8, timeLimit: 0 },
+    easy: { colorCount: 5, timeLimit: 0 },
+    medium: { colorCount: 6, timeLimit: 8 },
+    hard: { colorCount: 8, timeLimit: 5 },
+    impossible: { colorCount: 14, timeLimit: 5 },
+  },
+  musicTracks: {
+    karma: { src: "mixkit-karma-1183.mp3" },
+    smile: { src: "mixkit-smile-1076.mp3" },
+    "one-more-dance": { src: "mixkit-one-more-dance-288.mp3" },
+    "what-about-action": { src: "mixkit-what-about-action-474.mp3" },
+  },
+};
